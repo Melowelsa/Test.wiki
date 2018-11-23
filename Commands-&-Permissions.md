@@ -12,7 +12,7 @@
 # Permissions
 ➤ Name : Use  
 ➥ Permission : SafariNet.Use  
-➥ Description : Allow players to use safari-nets  
+➥ Description : Allow players to use safari-nets.  
 
 ➤ Name : Catch  
 ➥ Permission : SafariNet.Catch.[MobName](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html)  
